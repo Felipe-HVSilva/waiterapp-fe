@@ -1,7 +1,10 @@
+import { GlobalStyles } from "./styles/GlobalStyles";
+
 function App() {
   return (
     <>
-      <h1>WaiterApp</h1>
+      <GlobalStyles />
+      <h1>Hello</h1>
     </>
   );
 }
