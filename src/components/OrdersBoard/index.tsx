@@ -1,11 +1,18 @@
+import type { Order } from "../../types/Order";
 import { Board, OrdersContainer } from "./styles";
 
-export function OrdersBoard() {
+interface OrdersBoardProps {
+  icon: string;
+  title: string;
+  orders: Order[];
+}
+
+export function OrdersBoard({ icon, title }: OrdersBoardProps) {
   return (
     <Board>
       <header>
-        <span>⏱️</span>
-        <strong>Fila de espera</strong>
+        <span>{icon}</span>
+        <strong>{title}</strong>
         <span>(1)</span>
       </header>
 
